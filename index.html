@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>CONVERSOR DE TEMPERATURA</title>
+    <style>
+      body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #333;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.box-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 480px;
+}
+
+.primeiro_valor, .segundo_valor {
+    margin: 0;
+    padding: 20px;
+    border: none;
+    margin-bottom: 24px;
+}
+
+.input_valor {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    text-align: center;
+    margin-bottom: 16px;
+    background-color: white;
+    transition: border-color 0.2s ease;
+}
+
+.input_valor:focus {
+    outline: none;
+    border-color: #2196f3;
+}
+
+.input_valor::placeholder {
+    color: #757575;
+    font-size: 16px;
+}
+
+.input, .output {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    text-align: center;
+    margin-bottom: 16px;
+    background-color: white;
+    color: #333;
+    transition: border-color 0.2s ease;
+}
+
+.input:focus, .output:focus {
+    outline: none;
+    border-color: #2196f3;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    background-color: #2196f3;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 12px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #1976d2;
+}
+
+button#limpar {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+button#limpar:hover {
+    background-color: #bdbdbd;
+}
+
+.resultado {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 2px solid #e0e0e0;
+}
+
+h1 {
+    color: #1976d2;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+
+h2 {
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+h3.resultado_final {
+    color: #1976d2;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 16px 0;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box-container">
+            <form action="">
+                <h1>CONVERSOR DE TEMPERATURA</h1>
+                <fieldset class="primeiro_valor">
+                    <h2>Digite a temperatura:</h2>
+                    <input type="number" class="input_valor" name="valor" placeholder="Digite o valor">
+
+                    <select name="input" class="input">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </fieldset>
+                <fieldset class="segundo_valor">
+                    <h2>Converter para:</h2>
+                    <select name="output" class="output">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </fieldset>
+                <div class="btn">
+                    <button type="button" id="converter">CONVERTER</button>
+                    <button type="reset" id="limpar">LIMPAR</button>
+                </div>
+            </form>
+            <div class="resultado">
+                <h2>RESULTADO:</h2>
+                <h3 class="resultado_final">---</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
